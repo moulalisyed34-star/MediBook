@@ -1,0 +1,6 @@
+{
+  "name": "SmartCare Hospital Appointment System",
+  "description": "Book hospital appointments online, check real-time doctor availability with automatic next-available date suggestions, and manage patient and admin schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
